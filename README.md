@@ -13,8 +13,17 @@
 ## 🧑‍💻 About Me
 "Hello! I'm **Jung-hyeok Kim**, an aspiring developer dedicated to continuous growth and mastering the art of code."
 
-* <img src="https://img.shields.io/badge/-000000?style=flat&logo=42&logoColor=white" height="20" vertical-align="middle"> 42 Tokyo Cadet (On Leave)
-* 💻 **Codeit College coding camp** (10th Generation)
+## 🎓 Education & Experience
+
+- 🔬 **Inha Information Security Lab**  
+  Winter Undergraduate Research Intern  
+  `Dec 2026 – Present`
+
+- <img src="https://img.shields.io/badge/-000000?style=flat&logo=42&logoColor=white" height="20" vertical-align="middle"> **42 Tokyo**  
+  Cadet `On Leave`
+
+- 💻 **Codeit**  
+  College Coding Camp, 10th Cohort
 
 ---
 
