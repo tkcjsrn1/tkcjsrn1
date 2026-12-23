@@ -15,7 +15,7 @@
 
 ## 🎓 Education & Experience
 
-- 🔬 **Inha Information Security Lab**  
+- 🔬 **Inha University — Information Security Lab**  
   Winter Undergraduate Research Intern  
   `Dec 2026 – Present`
 
