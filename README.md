@@ -15,10 +15,6 @@
 
 ## 🎓 Education & Experience
 
-- 🔬 **Inha University — Information Security Lab**  
-  Winter Undergraduate Research Intern  
-  `Dec 2026 – Present`
-
 - <img src="https://img.shields.io/badge/-000000?style=flat&logo=42&logoColor=white" height="20" vertical-align="middle"> **42 Tokyo**  
   Cadet `On Leave`
 
